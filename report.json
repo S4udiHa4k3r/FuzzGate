@@ -1,0 +1,12 @@
+{
+  "target": "parser_harness.exe",
+  "crashes": [
+    {
+      "artifact": "crash_000_11560052",
+      "crash": "stack-buffer-overflow",
+      "signature": "fg_parse(unsigned > main > __tmainCRTStartup",
+      "duplicates": 23,
+      "minimized": null
+    }
+  ]
+}
